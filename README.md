@@ -58,10 +58,10 @@ Graphic designer by training, front-end developer for 10 years. I build design s
 
 #### Stack
 
-**Front-end:** React · Next.js · TypeScript · JavaScript · HTML · CSS / SCSS · Tailwind\
-**Motion & 3D:** GSAP · Lenis · Locomotive Scroll · Three.js\
-**Design systems:** Figma · Storybook\
-**Platforms:** Shopify (Liquid) · WordPress · Vercel\
+**Front-end:** React · Next.js · TypeScript · JavaScript · HTML · CSS / SCSS · BEM · Tailwind\
+**Motion & 3D:** GSAP · Lenis · Locomotive Scroll · Three.js · React Three Fiber\
+**Design systems:** Figma (components & variables) · Storybook\
+**Platforms:** Shopify (Liquid) · WordPress · WooCommerce · Vercel\
 **Tooling:** Git · Docker · Claude Code · GitHub Copilot
 
 #### Currently
